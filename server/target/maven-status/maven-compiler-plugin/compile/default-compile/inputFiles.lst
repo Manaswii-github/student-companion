@@ -1,0 +1,16 @@
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/dao/ProductDAO.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/dao/StockMovementDAO.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/models/Product.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/servlets/DashboardServlet.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/servlets/AuthServlet.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/servlets/StockServlet.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/models/Category.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/utils/JWTUtil.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/models/StockMovement.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/servlets/CategoryServlet.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/utils/DBConnection.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/utils/CORSFilter.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/dao/CategoryDAO.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/dao/UserDAO.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/models/User.java
+/Users/apple/student-life-companion/server/src/main/java/com/stockapp/servlets/ProductServlet.java

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Life Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP NAVBAR -->
+  <header class="topbar">
+    <h2>🎓 StudyApp</h2>
+    <div class="nav-right">
+      <button onclick="goLogin()">Login</button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR + MAIN -->
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Menu</h3>
+      <ul>
+        <li>🏠 Home</li>
+        <li onclick="goDashboard()">📊 Dashboard</li>
+        <li>📚 Learning Hub</li>
+        <li>📅 Planner</li>
+        <li>🧪 Tests</li>
+        <li>🏆 Rewards</li>
+        <li onclick="goProfile()">👤 Profile</li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+      <h1>Welcome 👋</h1>
+      <p>This is your student life companion dashboard.</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>📚 Learning</h3>
+          <p>Start your roadmap</p>
+        </div>
+
+        <div class="card">
+          <h3>🔥 Streak</h3>
+          <p>Keep your streak alive</p>
+        </div>
+
+        <div class="card">
+          <h3>📅 Planner</h3>
+          <p>Manage your tasks</p>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+  let user = localStorage.getItem("user");
+
+  if (user) {
+    window.location.href = "dashboard.html";
+  }
+</script>
+</body>
+</html>
+ 

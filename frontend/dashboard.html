@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Dashboard</h2>
+    <button onclick="goProfile()">Profile</button>
+  </nav>
+
+  <div class="dashboard">
+
+    <div class="card">
+      <h3>🔥 Streak</h3>
+      <p>3 Days</p>
+    </div>
+
+    <div class="card">
+      <h3>💰 Points</h3>
+      <p>120</p>
+    </div>
+
+    <div class="card">
+      <h3>📚 Task</h3>
+      <p>Complete Java Day 1</p>
+      <button>Mark Done</button>
+    </div>
+
+  </div>
+
+ <script>
+  let user = localStorage.getItem("user");
+
+  if (!user) {
+    window.location.href = "login.html";
+  }
+</script>
+</body>
+</html>

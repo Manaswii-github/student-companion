@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+  <div class="card">
+    <h2>👤 Profile</h2>
+
+    <p><strong>Email:</strong> <span id="userEmail"></span></p>
+    <p><strong>Points:</strong> 120 💰</p>
+    <p><strong>Streak:</strong> 3 Days 🔥</p>
+    <p><strong>Level:</strong> Beginner</p>
+
+    <hr>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script>
+    let user = localStorage.getItem("user");
+
+    if (!user) {
+      window.location.href = "login.html";
+    }
+
+    document.getElementById("userEmail").innerText = user;
+
+    function logout() {
+      localStorage.removeItem("user");
+      window.location.href = "login.html";
+    }
+  </script>
+
+</body>
+</html>
